@@ -1,0 +1,249 @@
+*,
+html {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-image: url("gambar/wpp1.jpg");
+    background-size: 1440px 100vh;
+    background-blend-mode: overlay;
+    background-repeat: no-repeat;
+    background-position: top;
+    background-attachment: scroll;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif, italic;
+}
+
+
+.container-nav {
+    background-image: linear-gradient(to right, rgb(99, 196, 235), rgb(0, 81, 255));
+    width: 100%;
+    height: 60px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    position: fixed;
+}
+
+.brand {
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    margin-top: 0%;
+}
+
+.firstname {
+color: black;
+font-weight: 700;
+font-size: 30px;
+font-style: italic;
+list-style-type: none;
+text-decoration: none;
+padding-left: 35px;
+}
+
+.firstname:hover {
+    color: #0400ff;
+    transition: 3ms;
+}
+
+.udln {
+text-decoration: none;
+font-style: italic;
+}
+
+.lastname {
+    color: white;
+    padding-left: 5px;
+    font-size: 35px;
+}
+
+.dropbtn {
+  background-color: black;
+  color: white;
+  margin: 10px;
+  padding: 16px;
+  font-size: 15px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.dropdown {
+    border: none;
+    border-radius: 20px;
+    list-style-type: none;
+    margin: 15px;
+    margin-top: 35px;
+    padding: 15px;
+    padding-right: 15px;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    background-color: #f9f9f9;
+    min-width: 60px;
+    border-radius: 20px;
+    border: none;
+    margin: 15px;
+    margin-top: 115px;
+    padding: 15px;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background-color: #188da1;
+  border-radius: 20px;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+.dropdown:hover .dropbtn {
+  background-color: rgb(26, 124, 148);
+  border-radius: 20px;
+}
+
+
+.ul-navbar {
+    display: flex;
+    height: 30px;
+    justify-content: center;
+    align-items: center;
+}
+
+.li-navbar {
+    list-style-type: none;
+    margin: 15px;
+    margin-top: 35px;
+    padding: 15px;
+    padding-right: 15px;
+    color: white;
+    font-size: 15px;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+.li-navbar:hover {
+    transition: .1ms ease-in-out;
+    transition-delay: .2ms;
+    color: black;
+}
+
+.a-navbar {
+    color: white;
+    text-decoration: none;
+    margin: 5px;
+    border-radius: 20px;
+}
+.a-navbar:hover {
+    transition: .1ms ease-in-out;
+    transition-delay: .2ms;
+    color: black;
+}
+
+.h1f {
+    background-image: linear-gradient(to left, rgb(63, 63, 226), rgb(96, 210, 255));
+    border-radius: 20px;
+    padding: 20px;
+}
+
+div.scroll-container {
+    border: 1px solid black;
+    overflow: auto;
+    white-space: nowrap;
+    padding: 10px;
+}
+
+div.scroll-container img {
+  padding: 10px;
+  border-radius: 30px;
+}
+
+
+.scrollgam {
+    display: flex;
+    flex-flow: nowrap;
+    overflow: auto;
+    white-space: nowrap;
+    padding: 15px;
+}
+
+
+.kartu {
+    padding: 10px;
+}
+
+.kartu img {
+    border-radius: 30px;
+}
+
+.btnco {
+    color: white;
+    background-color: #188da1;
+    border-radius: 25px;
+    padding: 10px;
+    width: 200px;
+    cursor: pointer;
+}
+
+.btnco:hover {
+    background-color: aquamarine;
+}
+
+.tntng {
+    background-image: linear-gradient(to bottom, rgb(56, 26, 141), rgb(103, 221, 250));
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+h2 {
+    margin: 20px;
+    
+}
+
+
+
+h3 {
+    line-height: 2.5;
+}
+
+.bggambar {
+    width: 100%;
+    height: 45vh;
+}
+
+
+
+
+
+
+
+.container-footer {
+    position: relative;
+    bottom: 0%;
+    height: 20vh;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.637);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 15px;
+}
+
